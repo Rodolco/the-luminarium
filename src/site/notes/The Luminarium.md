@@ -8,7 +8,7 @@ As of today please feel free to enjoy my delve into tabletop RPG's starting with
 
 ## <span style="color:rgb(194, 245, 255)">Blanc's Journey trough</span>
 
-### [[Blanc's Story/Move Journal/Arc 1/Arc 1 Intro\|Astroprisma]]
+### [[Blanc's Story/Blanc's Journal/Arc 1/Arc 1 Intro\|Astroprisma]]
 
 
 
